@@ -56,9 +56,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -1387,17 +1387,17 @@ Qiskit Interference | Exact Joint Distribution
 loto7_4740_k101.csv
 VALIDACIJA | NLL 16.54861328
 TEST       | NLL 16.54864799
-NEXT       | 02 05 07 10 23 32 38
+NEXT       | 02 x 07 y 23 z 38
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.54863775
 TEST       | NLL 16.54859434
-NEXT       | 01 08 13 15 33 35 39
+NEXT       | 01 x 13 y 33 z 39
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.54870394
 TEST       | NLL 16.54869200
-NEXT       | 03 12 18 21 24 26 29
+NEXT       | 03 x 18 y 24 z 29
 
 ==================================================================
 """
